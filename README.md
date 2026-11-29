@@ -26,7 +26,7 @@
 - 🏗️ I design backend systems with **Clean / Onion Architecture**, **SOLID principles**, and **Repository Pattern**.
 - 🔗 Comfortable across **REST, gRPC, and event-driven** service-to-service communication, with **RabbitMQ** for async messaging.
 - 🌐 Working with API Gateway routing using **YARP** and **Ocelot**.
-- 🐳 Preparing and running services on **Docker & Kubernetes**, with CI/CD via **Azure DevOps**.
+- 🐳 Preparing and running services on **Docker**, with CI/CD via **Azure DevOps**.
 - 🧠 I use AI-assisted tools (GitHub Copilot, Cursor, prompt engineering) to speed up delivery without cutting corners on architecture.
 - 🌍 Previously delivered large-scale platforms in **fintech, government/municipal, and enterprise** domains (Egypt & Saudi Arabia).
 
@@ -74,7 +74,6 @@
 **DevOps & Tools**
 <br/>
 <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white"/>
 <img src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white"/>
 <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
 <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white"/>
