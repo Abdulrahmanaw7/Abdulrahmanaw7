@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B0000,100:1a1a1a&height=220&section=header&text=Abdulrahman%20Ahmed&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Senior%20.NET%20Software%20Developer&descAlignY=58&descSize=20" width="100%"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=B22234&center=true&vCenter=true&width=700&lines=Building+scalable+.NET+microservices;ASP.NET+Core+%7C+EF+Core+%7C+Clean+Architecture;Payments+%26+Digital+Wallet+Systems;gRPC+%2B+REST+%2B+YARP+API+Gateways;Docker+%2F+Kubernetes+%2F+Azure+DevOps" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=B22234&center=true&vCenter=true&width=700&lines=Building+scalable+.NET+microservices;ASP.NET+Core+%7C+EF+Core+%7C+Clean+Architecture;Payments+%26+Digital+Wallet+Systems;gRPC+%2B+REST+%2B+YARP+API+Gateways;Docker+Azure+DevOps" alt="Typing SVG" />
 </a>
 
 </div>
